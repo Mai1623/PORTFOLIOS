@@ -1,6 +1,144 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f8fa;color:#252a34;font:16px/1.6 Arial,Helvetica,sans-serif}a{color:#2457a6;text-decoration:none}a:hover{text-decoration:underline}.cabecera{background:#17365d;color:#fff}.barra{max-width:1040px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.marca{color:white;font-weight:700;letter-spacing:.7px}nav{display:flex;gap:20px}nav a{color:white}.contenedor{max-width:1040px;margin:0 auto;padding:30px 22px 54px}.portada{padding:28px 0 38px}.portada h1,.titulo-pagina h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:10px 0;color:#172b4d}.portada p,.titulo-pagina p,.cabecera-seccion p,.tarjeta p,.panel p{color:#5f6876}.sobrelinea,.numero{font-size:.78rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#b32632}.boton{display:inline-block;margin-top:8px;padding:9px 15px;border-radius:5px;background:#2457a6;color:white;font-weight:700}.seccion{padding-top:10px}.cabecera-seccion h2,.panel h2{font-size:1.55rem;margin:4px 0;color:#172b4d}.rejilla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.dos-columnas{grid-template-columns:repeat(2,minmax(0,1fr))}.tarjeta,.panel{background:white;border:1px solid #dfe3e8;border-radius:7px;padding:18px}.tarjeta h2,.tarjeta h3{margin:8px 0;color:#172b4d;font-size:1.1rem}.tarjeta p{font-size:.94rem;margin:0 0 10px}.tarjeta>a{font-weight:700}.tarjeta.actual{border-color:#b32632}.tarjeta.pendiente{background:#f0f2f5;color:#606875}.estado{display:inline-block;margin-left:7px;font-size:.75rem;color:#b32632}.titulo-pagina{padding:16px 0 20px}.migas{font-size:.9rem;color:#667080;margin-bottom:14px}.panel{margin:16px 0 20px}.volver{display:inline-block;margin:12px 0;font-weight:700}.pie{background:#17365d;color:white}.pie-interior{max-width:1040px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;gap:12px;font-size:.9rem}.pie a{color:white}.lista-archivos,.lista-simple{padding-left:22px}.lista-archivos li,.lista-simple li{margin:7px 0}.lista-ejercicios{padding-left:28px}.lista-ejercicios li{padding:3px 0}.pendiente-texto{color:#a12a2a;font-size:.9em}.pendiente-ejercicio a{color:#656d79}.lista-ejercicios li::marker{color:#768397;font-weight:700}code{background:#eef2f7;padding:2px 4px;border-radius:3px}.archivo{padding:14px;border-bottom:1px solid #e1e5ec}.tipo{font-size:.75rem;color:#b32632;font-weight:700}.tabla-scroll{width:100%;overflow-x:auto;margin:14px 0}.tabla-pruebas{width:100%;border-collapse:collapse;background:white;font-size:.94rem}.tabla-pruebas th{background:#17365d;color:white;text-align:left}.tabla-pruebas th,.tabla-pruebas td{padding:9px 11px;border:1px solid #dfe3e8}.tabla-pruebas tbody tr:nth-child(even){background:#f4f6f8}.salida{overflow-x:auto;padding:12px 14px;background:#17202d;color:#edf2fa;border-radius:5px;font-size:.88rem}@media(max-width:760px){.rejilla{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.barra,.contenedor{padding-left:16px;padding-right:16px}.rejilla,.dos-columnas{grid-template-columns:1fr}nav{gap:12px}.pie-interior{flex-direction:column}}
-.explicacion-ejercicio{color:#5f6876;font-size:.95em}.panel h3{margin:18px 0 6px;color:#253b5d}.panel .lista-ejercicios{margin-top:6px}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
 
-.explicacion-ejercicio{color:#5f6876;font-size:.95em}.panel h3{margin:18px 0 6px;color:#253b5d}.panel .lista-ejercicios{margin-top:6px}
+header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+}
 
-.explicacion-ejercicio{color:#5f6876;font-size:.95em}.panel h3{margin:18px 0 6px;color:#253b5d}.panel .lista-ejercicios{margin-top:6px}
+header h1 {
+    margin: 0 0 0.5rem 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.topic-card {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.topic-card h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.topic-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.topic-card li {
+    margin-bottom: 1.2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px dashed #ecf0f1;
+}
+
+.topic-card li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.topic-card p {
+    margin: 0.3rem 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.topic-card a {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.topic-card a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.columns-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+
+.topic-card li { overflow-wrap: anywhere; }
+.topic-card .count { float: right; color: #6b7280; font-size: .85rem; }
+.file-actions { display: flex; gap: .75rem; margin-top: .25rem; font-size: .8rem; }
+.empty-unit { grid-column: 1 / -1; padding: 1rem; background: #fff; border-radius: 5px; color: #555; }
+.menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.menu-card {
+    background: whole;
+    background: #fff;
+    color: #2c3e50;
+    padding: 1rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: background 0.2s, transform 0.2s;
+}
+
+.menu-card:hover {
+    background: #3498db;
+    color: #fff;
+    transform: translateX(5px);
+}
+
+.intro {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #2c3e50;
+    color: #fff;
+    margin-top: 3rem;
+}
+
+.exercise-description { margin: .3rem 0 .2rem; color: #555; font-size: .9rem; line-height: 1.45; }
+.file-name { font-weight: bold; }
+.file-actions { display: flex; gap: .8rem; margin-top: .25rem; font-size: .82rem; }
