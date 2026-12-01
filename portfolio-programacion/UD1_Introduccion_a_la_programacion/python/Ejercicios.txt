@@ -1,0 +1,117 @@
+---- TEMA 1 ----
+Pseudocódigo
+Ejercicio 1 - Línea del tiempo: Historia de la programación
+Ejercicio 2 - En que consiste la programación
+Ejercicio 3 - Comparación de lenguajes
+Ejercicio 4 - Calcular área 
+Ejercicio 5 - Calcular nota media 3 actividades
+Ejercicio 6 - Persona mayor de edad o no 
+Ejercicio 7 - Calcular nota media ponderada
+
+
+Python --> 
+Ejercicio 8 - Hola "nombre"
+Ejercicio 9 - Ficha del programador
+Ejercicio 10 - Conversor de temperatura
+Ejercicio 11 - Reparto de caramelos
+Ejercicio 12 - Verificador de elegibilidad para descuento
+Ejercicio 13 - Generador de ticket de compra con impuestos y propina
+
+Java --> 
+Ejercicio 14 - Conversor edad perro
+Ejercicio 15 - Gestión de inventario
+Ejercicio 16 - Pedir número
+Ejercicio 17 - Calculo Descuento
+Ejercicio 17 - Simulador Crono
+Ejercicio 18 - Año nacimiento
+Ejercicio 19 - Rango de valores
+Ejercicio 20 - Calculo media aritmética
+Ejercicio 21 - Calcular longitud
+Ejercicio 22 - Limite de edad
+Ejercicio 24 - Algoritmo salir calle
+Ejercicio 25 - Calcular beneficios
+Ejercicio 26 - Comprobaciones
+Ejercicio 27 - Calculadora de precio de entrada
+Ejercicio 27 - Calculadora de precio de entrada según la edad
+Ejercicio 28 - Nota media calificaciones
+
+---- TEMA 2 ----
+Ejercicio 1 - Hola usuario
+Ejercicio 2 - Suma de 2 números
+Ejercicio 3 - Login
+Ejercicio 4 - Usuario incorrecto
+Ejercicio 5 - Mayor o menor
+Ejercicio 6 - Par o impar
+Ejercicio 7 - Año bisiesto
+Ejercicio 8 - Calificación
+Ejercicio 8 - Calificación con Switch
+Ejercicio 9 - Calculadora básica
+Ejercicio 10 - Triangulo
+Ejercicio 11 - Muestra líneas de texto
+Ejercicio 12 - Contar hasta un número
+Ejercicio 13 - Contar un numero "hacer mientras"
+Ejercicio 14 - Contar un numero "repetir hasta"
+Ejercicio 15 - Contar un numero hasta "para"
+Ejercicio 16 - Cajero automático "break"
+Ejercicio 17 - Contador números pares "continue"
+Ejercicio 18 - Pin correcto
+Ejercicio 19 - Reto - El guardián del sistema
+Ejercicio 20 - Sumar numero hasta tecla cero
+Ejercicio 21 - Tabla multiplicar
+Ejercicio 22 - Suma de números
+Ejercicio 23 - Suma inversa
+Ejercicio 24 - Suma pares
+Ejercicio 25 - Factorial
+Ejercicio 26 - Numero divisor
+Ejercicio 27 - Numeros primos
+Ejercicio 28 - Promedio
+
+
+---- Tema 3 ----
+Ejercicio 1 - Detective del código
+Ejercicio 2 - Completar código 
+Ejercicio 3 - Calcular importe compra
+Ejercicio 4 - Calculadora modular
+Ejercicio 5 - Calculadora
+Ejercicio 6 - Refactorización
+Ejercicio 7 - Calculadora con potencia y raíz
+Ejercicio 8 - Generar numero aleatorio 1-100
+
+---- tema 4 ---- 
+Ejercicio 1 - Mis cinco números
+Ejercicio 2 - Temperaturas semanales
+Ejercicio 3 - Gestión de precios
+Ejercicio 4 - Invertir posiciones
+Ejercicio 5 - analizador de posiciones
+Ejercicio 6 - recorrido de un array
+Ejercicio 7 - estadísticas de temperaturas
+Ejercicio 8 - actualización de precios
+Ejercicio 9 - clasificación de notas
+Ejercicio 10 - invertir un array
+Ejercicio 11 - eliminar valores repetidos
+Ejercicio 12 - ¿Esta el numero?
+Ejercicio 13 - buscador de posiciones
+Ejercicio 14 - contador de apariciones
+Ejercicio 15 - estadísticas de una clase
+Ejercicio 16 - análisis de un array
+Ejercicio 17 - biblioteca de operaciones sobre arrays
+Ejercicio 18 - métodos que modifican arrays
+Ejercicio 19 - gestor de notas modular
+Ejercicio 20 - primeros pasos con matrices
+Ejercicio 21 - notas de una clase
+Ejercicio 22 - información de una palabra
+Ejercicio 23 - construir un nombre completo
+Ejercicio 24 - comparador de palabras
+Ejercicio 25 - analizador de usuario
+Ejercicio 26 - generador de iniciales
+Ejercicio 27 - buscador de palabras
+Ejercicio 28 - extractor de textos
+Ejercicio 29 - limpiador de datos
+Ejercicio 30 - validador de archivos
+Ejercicio 31 - analizador de correo electrónico
+Ejercicio 32 - contador de vocales
+Ejercicio 33 - analizador de caracteres
+Ejercicio 34 - buscador de caracteres
+Ejercicio 35 - palíndromos
+Ejercicio 36 - analizador de frases
+Ejercicio 37 - validación de códigos de producto
