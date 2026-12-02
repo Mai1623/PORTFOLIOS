@@ -36,11 +36,11 @@ public class Ejercicio5 {
 
         // Pedir una posición
         System.out.println("Introduce una posición:");
-        int posicion = teclado.nextInt();
+        int Posicion = teclado.nextInt();
 
         // Comprobar si la posición es válida
-        if (posicion >= 0 && posicion < tamano) {
-            System.out.println("El valor es: " + numeros[posicion]);
+        if (Posicion >= 0 && Posicion < tamano) {
+            System.out.println("El valor es: " + numeros[Posicion]);
         } else {
             System.out.println("La posición no es válida");
         }

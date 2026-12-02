@@ -3,7 +3,7 @@
        
     import java.util.Scanner;
 
-public class ejercicio17 {
+public class Ejercicio17 {
 
     public static void main(String[] args) {
         // el valor no puede cambiar y guarda numemos con decimales

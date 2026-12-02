@@ -9,7 +9,7 @@ Promedio: Pedir al usuario que introduzca varios números hasta pulsar la tecla 
 
 import java.util.Scanner;
 
-public class ejercicio28 {
+public class Ejercicio28 {
     public static void main(String[] args) {
 
         Scanner teclado = new Scanner(System.in);

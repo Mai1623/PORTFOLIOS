@@ -13,7 +13,7 @@ Este tipo de algoritmos se llaman acumuladores
 
 import java.util.Scanner; 
 
-public class ejercicio20DoWhile { 
+public class Ejercicio20DoWhile { 
     public static void main(String[] args) { 
         Scanner teclado = new Scanner(System.in); 
         // Variable que guardará el número introducido

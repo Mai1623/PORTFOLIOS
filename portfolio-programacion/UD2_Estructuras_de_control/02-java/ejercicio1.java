@@ -11,7 +11,7 @@ import java.util.Scanner; // Importamos Scanner para leer datos por teclado.
 */ 
 
 import java.util.Scanner;
-public class ejercicio1 { // Declaramos la clase principal del programa.
+public class Ejercicio1 { // Declaramos la clase principal del programa.
 
     public static void main(String[] args) { // Método principal: aquí empieza la ejecución.
 

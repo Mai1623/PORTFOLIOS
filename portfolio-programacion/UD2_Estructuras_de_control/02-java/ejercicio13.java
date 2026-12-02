@@ -1,5 +1,5 @@
 /*
-ejercicio13 contar hasta un numero usando "hacer mientras"
+Ejercicio13 contar hasta un numero usando "hacer mientras"
 */
 
 /**
@@ -9,7 +9,7 @@ ejercicio13 contar hasta un numero usando "hacer mientras"
 
 import java.util.Scanner; 
 
-public class ejercicio13 {
+public class Ejercicio13 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
         

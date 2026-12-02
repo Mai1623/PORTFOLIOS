@@ -9,7 +9,7 @@ Mostrar usando un for y el continue solo los numeros pares desde el 1 al 10.
  */
 
 
-public class ejercicio17 {
+public class Ejercicio17 {
     public static void main(String[] args) {
         // Iniciamos desde el 1 y que vaya hasta el 10, incrementando de 1 en 1
         for (int num = 1; num <= 10; num++) {

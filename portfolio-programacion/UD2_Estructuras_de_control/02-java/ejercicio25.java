@@ -9,7 +9,7 @@ Factorial: Calcular el factorial de un número introducido por el usuario
 
 import java.util.Scanner;
 
-public class ejercicio25 {
+public class Ejercicio25 {
     // Método principal donde comienza el programa.
     public static void main(String[] args) {
         // Creamos un Scanner para leer el teclado.

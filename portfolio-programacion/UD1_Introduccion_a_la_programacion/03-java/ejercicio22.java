@@ -2,7 +2,7 @@
 de edad (mediante un literal booleano: true o false). */
 
 import java.util.Scanner;
-public class ejercicio22 {
+public class Ejercicio22 {
     public static void main(String[] args) {
         //Introducir por teclado
         Scanner teclado = new Scanner(System.in);

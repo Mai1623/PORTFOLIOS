@@ -17,7 +17,7 @@ solicitar una nota numerica y mostrar la calificacion correspondiente
 
 import java.util.Scanner;
 
-public class ejercicio8 {
+public class Ejercicio8 {
     public static void main(String[] args) {
         // Iniciamos el Scanner
         Scanner teclado = new Scanner(System.in);

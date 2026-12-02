@@ -1,4 +1,4 @@
-public class ejercicio14 {
+public class Ejercicio14 {
 	public static  void main(String[] args) {
             int edadHumana = 4;
             int factorPerruno = 7; //completar con el valor 7

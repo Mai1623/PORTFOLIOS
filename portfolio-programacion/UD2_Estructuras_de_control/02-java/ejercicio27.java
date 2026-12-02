@@ -10,7 +10,7 @@ Números primos: Determinar si un número introducido por el usuario es primo. (
 
 import java.util.Scanner;
 
-public class ejercicio27 {
+public class Ejercicio27 {
     public static void main(String[] args) {
 
         Scanner teclado = new Scanner(System.in);

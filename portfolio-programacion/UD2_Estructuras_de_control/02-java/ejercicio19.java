@@ -13,7 +13,7 @@ Añade un menú a tu elección con switch cuando acierte.
 
 import java.util.Scanner;
 
-public class ejercicio19 {
+public class Ejercicio19 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
         // PIN correcto

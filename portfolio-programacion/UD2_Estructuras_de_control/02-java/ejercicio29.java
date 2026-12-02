@@ -8,7 +8,7 @@ Crea un programa en Java que encuentre y muestre por pantalla los 10 primeros n√
  */
 
 
-public class ejercicio29 {
+public class Ejercicio29 {
     public static void main(String[] args) {
         // Contamos los n√∫meros primos encontrados
         int contador = 0;

@@ -21,7 +21,7 @@ y coloca la palabra clave break; dentro de ese bloque condicional.
 
 import java.util.Scanner; 
 
-public class ejercicio16 { 
+public class Ejercicio16 { 
 
     public static void main(String[] args) { 
 

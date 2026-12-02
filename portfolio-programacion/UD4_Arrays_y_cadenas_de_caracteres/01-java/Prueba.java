@@ -12,7 +12,7 @@ public class Prueba {
         
 
     String texto = "Estamos aprendiendo Java";
-    int posicion = texto.indexOf("Java");
-    System.out.println(posicion);
+    int Posicion = texto.indexOf("Java");
+    System.out.println(Posicion);
 }
 }

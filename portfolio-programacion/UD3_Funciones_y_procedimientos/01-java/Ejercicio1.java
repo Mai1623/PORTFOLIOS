@@ -27,7 +27,7 @@ public static int calcularAreaRectangulo(int base, int altura) { return base * a
  */
 
 
-public class ejercicio1 {
+public class Ejercicio1 {
 
     // Declara un método público y estático que calcula el área de un rectángulo.
     // Recibe la base y la altura como números enteros.

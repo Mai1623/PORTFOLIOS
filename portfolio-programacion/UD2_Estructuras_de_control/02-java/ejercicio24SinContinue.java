@@ -7,7 +7,7 @@
  * @author 06_1DAW
  */
 
-public class ejercicio24SinContinue {
+public class Ejercicio24SinContinue {
     public static void main(String[] args) {
         // Creamos una variable para guardar la suma
         int suma = 0;

@@ -9,7 +9,7 @@ contar hasta un numero usando "para"
 
 import java.util.Scanner;
 
-public class ejercicio15 {
+public class Ejercicio15 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         

@@ -9,7 +9,7 @@ import java.time.Clock;
  */
 
 
-public class ejemploDoWhile {
+public class EjemploDoWhile {
     public static void main(String[] args) {
         
         int numero = 1; //Empezamos en 1

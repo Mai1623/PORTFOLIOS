@@ -10,7 +10,7 @@ cada número.*/
 
 import java.util.Scanner; // Importamos Scanner para leer datos por teclado.
 
-public class ejercicio2 { // Declaramos la clase principal del programa.
+public class Ejercicio2 { // Declaramos la clase principal del programa.
 
     public static void main(String[] args) { // Método principal: aquí comienza la ejecución.
 

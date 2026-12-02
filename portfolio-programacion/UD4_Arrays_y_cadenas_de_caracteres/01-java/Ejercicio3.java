@@ -43,11 +43,11 @@ public class Ejercicio3 {
 
         // Cambiar un precio
         System.out.println("¿Qué producto quieres cambiar? (1-5)");
-        int posicion = teclado.nextInt();
+        int Posicion = teclado.nextInt();
 
-        if (posicion >= 1 && posicion <= 5) {
+        if (Posicion >= 1 && Posicion <= 5) {
             System.out.println("Introduce el nuevo precio:");
-            precios[posicion - 1] = teclado.nextDouble();
+            precios[Posicion - 1] = teclado.nextDouble();
         } else {
             System.out.println("Posición incorrecta");
         }

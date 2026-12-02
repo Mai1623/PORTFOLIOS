@@ -10,7 +10,7 @@ y si necesita ir a la biblioteca. El algoritmo debe mostrar mediante un booleano
 
 import java.util.Scanner;
 
-public class ejercicio24 {
+public class Ejercicio24 {
     public static void main(String[] args) {
         //leer lo que escribimos
         Scanner teclado = new Scanner(System.in);

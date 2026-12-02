@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class ejercicio16 {
+public class Ejercicio16 {
     public static  void main(String[] args) {
         //antes de nda, hay que pedir introducir numero
         System.out.println("Introduce un numero: ");

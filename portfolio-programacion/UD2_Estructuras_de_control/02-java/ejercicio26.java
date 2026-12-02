@@ -10,6 +10,6 @@ b Escribe un flujograma para este pseudocódigo. ¿Qué hace el programa?
  *
  * @author 06_1DAW
  */
-public class ejercicio26 {
+public class Ejercicio26 {
     
 }

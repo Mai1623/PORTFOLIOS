@@ -37,7 +37,7 @@ public class Ejercicio27 {
         // comprobar si tiene la palabra
         System.out.println("La frase tiene la palabra? " + frase.contains(palabra));
         
-        // buscar la posicion de la primera aparicion
+        // buscar la Posicion de la primera aparicion
         System.out.println("Posicion: " + frase.indexOf(palabra));
         
         //comprobar si empieza por esa palabra

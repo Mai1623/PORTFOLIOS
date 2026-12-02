@@ -15,7 +15,7 @@ b Escribe un flujograma para este pseudocódigo. ¿Qué hace el programa?
 import java.util.Scanner;
 
 // Creamos la clase principal.
-public class ejercicio261 {
+public class Ejercicio261 {
 
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);

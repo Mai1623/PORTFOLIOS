@@ -21,7 +21,7 @@ Primera Parte
  */
 import java.util.Scanner;
 
-public class ejercicio27 {
+public class Ejercicio27 {
 
     public static void main(String[] args) {
         //leer lo que escribimos

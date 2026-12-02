@@ -8,7 +8,7 @@ Tabla de multiplicar: Imprimir la tabla de multiplicar de un número.
  */
 
 import java.util.Scanner; 
-public class ejercicio21 { 
+public class Ejercicio21 { 
 
     public static void main(String[] args) { 
         Scanner teclado = new Scanner(System.in);

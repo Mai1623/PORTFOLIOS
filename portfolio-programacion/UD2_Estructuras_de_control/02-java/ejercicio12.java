@@ -12,7 +12,7 @@ ejemplo: si introduzco 3, el programa muestra 1, 2 y 3.
 
 import java.util.Scanner;
 
-public class ejercicio12 {
+public class Ejercicio12 {
 
     private static int num;
 

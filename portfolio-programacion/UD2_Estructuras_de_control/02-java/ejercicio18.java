@@ -41,7 +41,7 @@ Modifica el programa para que, cuando el usuario acierte el PIN, también muestr
 
 import java.util.Scanner;
 
-public class ejercicio18 {
+public class Ejercicio18 {
 
     public static void main(String[] args) {
 

@@ -15,7 +15,7 @@ siguiente dia sin el break y con el do-while
 
 import java.util.Scanner;
 
-public class ejercicio19BREAK {
+public class Ejercicio19BREAK {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
         // PIN correcto

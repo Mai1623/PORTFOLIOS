@@ -9,7 +9,7 @@ Contar hasta un numero usando "repetir hasta"
 
 import java.util.Scanner; 
 
-public class ejercicio14 {
+public class Ejercicio14 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
         

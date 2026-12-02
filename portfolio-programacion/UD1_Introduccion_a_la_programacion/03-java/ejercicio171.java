@@ -2,7 +2,7 @@
     //    operadores aritmeticos y de momdulo (/ y %) para descomponerlo y mostrar en
 //pantalla cuantas horas, minutos y segundos exactos representa.
 import java.util.Scanner;
-    public class ejercicio171 {
+    public class Ejercicio171 {
 
         public static void main(String[] args) {
                // numero entero

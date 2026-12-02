@@ -9,7 +9,7 @@
  */
 
 import java.util.Scanner;
-public class ejercicio25While {
+public class Ejercicio25While {
     public static void main(String[] args) {
         // Creamos un Scanner para leer el teclado.
         Scanner teclado = new Scanner(System.in);

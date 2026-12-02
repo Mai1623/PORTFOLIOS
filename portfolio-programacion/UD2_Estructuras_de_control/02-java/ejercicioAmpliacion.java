@@ -36,6 +36,6 @@ Pistas para resolverlo (intentar no mirarlas al principio)
  *
  * @author Maitane
  */
-public class ejercicioAmpliacion {
+public class EjercicioAmpliacion {
     
 }

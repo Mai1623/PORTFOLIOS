@@ -9,6 +9,6 @@
 
 
 import java.util.Scanner;
-    public class ejercicio21 {
+    public class Ejercicio21 {
         
     }

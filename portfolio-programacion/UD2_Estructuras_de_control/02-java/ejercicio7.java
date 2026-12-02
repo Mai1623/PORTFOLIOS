@@ -10,7 +10,7 @@ Un año es bisiesto si cumple las condiciones:
 
 import java.util.Scanner; // Importamos Scanner para leer datos por teclado.
 
-public class ejercicio7 { // Declaramos la clase principal.
+public class Ejercicio7 { // Declaramos la clase principal.
 
     public static void main(String[] args) { // Método principal donde comienza el programa.
 

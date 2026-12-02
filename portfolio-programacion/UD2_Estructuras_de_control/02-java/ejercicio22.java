@@ -8,7 +8,7 @@ Suma de números: Calcular la suma de los números del 1 al 100.
  */
 
 
-public class ejercicio22 {
+public class Ejercicio22 {
     public static void main(String[] args) {
         // Creamos una variable para guardar la suma
         int suma = 0;

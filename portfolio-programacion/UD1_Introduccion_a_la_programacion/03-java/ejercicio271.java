@@ -23,7 +23,7 @@ Segunda parte
 
 import java.util.Scanner;
 
-public class ejercicio271 {
+public class Ejercicio271 {
 
     public static void main(String[] args) {
         //leer lo que escribimos

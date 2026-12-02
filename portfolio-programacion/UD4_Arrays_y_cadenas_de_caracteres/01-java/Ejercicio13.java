@@ -29,7 +29,7 @@ public class Ejercicio13 {
         
         // Crear una variable para guardar la posición del número
         // Inicializamos a -1 porque esa posición no existe en el array 
-        int posicion = -1;
+        int Posicion = -1;
         
         // Recorrer el array para buscar el número
         for (int i = 0; i < numeros.length; i++) {
@@ -37,14 +37,14 @@ public class Ejercicio13 {
             // Comprobar si el número actual coincide con el buscado
             if (numeros[i] == buscar) {
                 // Guardar la posición donde hemos encontrado el número
-                posicion = i;
+                Posicion = i;
                 // Salir del bucle porque ya hemos encontrado el número
                 break;
             }
         }
         // Mostrar la posición si se ha encontrado el número
-        if (posicion != -1) {
-            System.out.println("El número se encuentra en la posición " + posicion);
+        if (Posicion != -1) {
+            System.out.println("El número se encuentra en la posición " + Posicion);
         } else {
             // Si la posición sigue siendo -1, el número no existe
             System.out.println("El número " + buscar + " no se encuentra en el array.");

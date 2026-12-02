@@ -1,4 +1,4 @@
-public class rango {
+public class Rango {
     public static  void main(String[] args) {
         byte a = 127;
         a = (byte) (a + 1);

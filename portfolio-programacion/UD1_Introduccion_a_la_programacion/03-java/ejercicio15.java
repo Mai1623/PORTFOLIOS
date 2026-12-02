@@ -1,4 +1,4 @@
-/// Crear un programa GestionInventario.java (ejercicio15.java) que declare la
+/// Crear un programa GestionInventario.java (Ejercicio15.java) que declare la
 ///cantidad de pociones de un jugador (int), su precio unitario (double) y un
 ///estado de mochila llena (boolean).
 
@@ -6,7 +6,7 @@
 // - Descontando el importe de un total de oro guardado en otra variable.
 // - Mostrando el estado final de la mochila como llena.
 
-public class ejercicio15 {
+public class Ejercicio15 {
 	public static  void main(String[] args) {
             // variables
            int cantidadPociones = 5;

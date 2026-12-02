@@ -1,0 +1,16 @@
+PORTFOLIO DE PROGRAMACIÓN - 1.º DAW
+
+ESTADO
+El material incluido llega hasta la UD5, que está en curso. Las unidades posteriores se irán completando cuando se trabajen en clase.
+
+CÓMO CONSULTARLO
+1. Descomprime la carpeta completa.
+2. Abre index.html en un navegador.
+3. Usa el menú para entrar en cada unidad.
+4. Abre los archivos .java con el IDE que utilices en clase. Conserva juntos los archivos de una misma actividad, especialmente cuando una clase usa otra.
+
+CÓMO AÑADIR UNA EVIDENCIA
+Guarda el archivo en la carpeta de su unidad y enlázalo desde la página correspondiente. Añade una breve explicación del objetivo, el concepto practicado y cómo comprobaste el resultado. Si incluyes capturas del IDE, que muestren tu propio código y ejecución.
+
+NOTA
+Los textos que indican material pendiente describen archivos que no venían en el ZIP original. No se han inventado soluciones para esos ejercicios.

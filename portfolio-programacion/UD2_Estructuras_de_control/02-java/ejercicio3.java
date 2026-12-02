@@ -10,7 +10,7 @@ el código. */
  */
 import java.util.Scanner;
 
-public class ejercicio3 {
+public class Ejercicio3 {
     public static void main(String[] args) {
         final String usuarioCorrecto = "Maitane";
     // Si el usuario coincide muestr el mensaje, si no, no lo muestra

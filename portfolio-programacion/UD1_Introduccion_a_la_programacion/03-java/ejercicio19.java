@@ -1,8 +1,8 @@
 // El tipo short permite almacenar valores comprendidos entre -32768 y
-// 32767. Escribir un programa que compruebe que el rango de valores de
+// 32767. Escribir un programa que compruebe que el Rango de valores de
 // un tipo se comporta de forma cíclica, es decir, el valor siguiente al
 // máximo es el valor mínimo.
-public class ejercicio19 {
+public class Ejercicio19 {
 
     public static void main(String[] args) {
         // numero maximo que se almacena

@@ -11,7 +11,7 @@ Dadas las dos declaraciones incompletas, escríbelas rellenando lo que falta
  * @author Maitane Navarro
  */
 
-public class ejercicio2 {
+public class Ejercicio2 {
 
     public static int calcularDoble(int numero){
         return numero * 2;

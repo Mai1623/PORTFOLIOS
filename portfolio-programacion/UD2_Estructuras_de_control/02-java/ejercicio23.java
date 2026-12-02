@@ -7,7 +7,7 @@ Suma inversa: realiza la suma desde el 100 al 1
  * @author Maitane Navarro
  */
 
-public class ejercicio23 {
+public class Ejercicio23 {
     public static void main(String[] args) {
         // Creamos una variable para guardar la suma
         int suma = 0;

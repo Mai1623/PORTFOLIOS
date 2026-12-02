@@ -8,7 +8,7 @@ fijado en 2,35€ y el kilo de peras en 1,95€.
 
 import java.util.Scanner;
 
-    public class ejercicio25 {
+    public class Ejercicio25 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 

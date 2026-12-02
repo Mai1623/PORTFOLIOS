@@ -6,7 +6,7 @@
 
 import java.util.Scanner;
 
-public class ejercicio4 {
+public class Ejercicio4 {
     public static void main(String[] args) {
         final String usuarioCorrecto = "Maitane";
     // Si el usuario coincide muestr el mensaje, si no, no lo muestra
