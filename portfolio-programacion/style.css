@@ -1,0 +1,336 @@
+
+/* ==========================================
+   PORTFOLIO PROGRAMACION - 1 DAW
+   GRAFITO Y AZUL ELECTRICO
+   ========================================== */
+
+/* CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 14px;
+    color: #292D32;
+    background-color: #F0F1F3;
+    line-height: 1.6;
+}
+
+/* CABECERA */
+
+header {
+    background-color: #20252B;
+    color: #FFFFFF;
+    padding: 25px 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #B9C0C9;
+    font-size: 13px;
+}
+
+/* MENU PRINCIPAL */
+
+nav {
+    background-color: #30363E;
+    border-bottom: 3px solid #1687E8;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 58px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 9px 10px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.activo {
+    background-color: #1687E8;
+    color: #FFFFFF;
+}
+
+nav .menu-extra {
+    position: absolute;
+    right: 15px;
+    display: flex;
+    gap: 6px;
+}
+
+nav .menu-extra a {
+    background-color: #1687E8;
+    color: #FFFFFF;
+    padding: 9px 13px;
+}
+
+nav .menu-extra a:hover,
+nav .menu-extra a:focus {
+    background-color: #0867B5;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9DDE2;
+}
+
+h2 {
+    color: #20252B;
+    font-size: 21px;
+    font-weight: bold;
+    border-bottom: 2px solid #1687E8;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #1687E8;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+h4 {
+    color: #20252B;
+    font-size: 14px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* MIGAS DE PAN */
+
+.migas {
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #737B84;
+}
+
+.migas a {
+    color: #086FC4;
+    text-decoration: none;
+}
+
+.migas a:hover,
+.migas a:focus {
+    text-decoration: underline;
+}
+
+/* LISTA DE UNIDADES */
+
+.lista-unidades {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.lista-unidades li {
+    border-bottom: 1px solid #E1E4E8;
+    padding: 15px 10px;
+}
+
+.lista-unidades a {
+    color: #086FC4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lista-unidades a:hover,
+.lista-unidades a:focus {
+    color: #1687E8;
+    text-decoration: underline;
+}
+
+/* EJERCICIOS Y ARCHIVOS */
+
+.lista-archivos {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.lista-archivos li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 10px;
+    border-bottom: 1px solid #E1E4E8;
+}
+
+.enlace-ejercicio {
+    color: #086FC4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.enlace-ejercicio:hover,
+.enlace-ejercicio:focus {
+    color: #1687E8;
+    text-decoration: underline;
+}
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background-color: #1687E8;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 8px 13px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #1687E8;
+}
+
+.boton:hover,
+.boton:focus {
+    background-color: #0867B5;
+    border-color: #0867B5;
+}
+
+/* CAJAS DE CONTENIDO */
+
+.seccion {
+    margin-top: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #E1E4E8;
+}
+
+/* CODIGO */
+
+pre {
+    background-color: #20252B;
+    color: #FFFFFF;
+    padding: 15px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #20252B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* ACCESIBILIDAD */
+
+a:focus {
+    outline: 2px solid #1687E8;
+    outline-offset: 3px;
+}
+
+/* IMAGENES */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* IMPRESION */
+
+@media print {
+    nav,
+    footer,
+    .boton {
+        display: none;
+    }
+
+    body,
+    main {
+        background-color: #FFFFFF;
+        border: none;
+    }
+}
+
+.acciones-archivos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.nombre-ejercicio {
+    font-weight: bold;
+}
+
+.archivo-faltante {
+    color: #737B84;
+    font-size: 12px;
+    font-style: italic;
+}
+
+
+/* Adaptación del menú y las listas a pantallas estrechas */
+@media (max-width: 900px) {
+    nav { flex-wrap: wrap; justify-content: flex-start; }
+    nav .menu-extra { position: static; flex-wrap: wrap; margin-left: auto; }
+    main { margin: 16px; padding: 20px; }
+}
+
+@media (max-width: 600px) {
+    nav { gap: 4px; padding: 10px; }
+    nav a { padding: 8px; }
+    nav .menu-extra { width: 100%; margin: 4px 0 0; }
+    .lista-archivos li { align-items: flex-start; flex-direction: column; }
+    .acciones-archivos { justify-content: flex-start; }
+    main { margin: 10px; padding: 16px; }
+}
+
+.nota-progreso {
+    padding: 12px 15px;
+    border-left: 4px solid #1687E8;
+    background: #F0F6FC;
+}
+
+
+/* Tarjetas para evidencias seleccionadas */
+.evidencias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+.evidencia-card {
+    padding: 18px;
+    border: 1px solid #D9DDE2;
+    border-top: 4px solid #1687E8;
+    background: #F8FAFC;
+}
+.evidencia-card h3 { margin-top: 0; }
+.evidencia-card p { margin: 0 0 12px; }
+.evidencia-card .boton { margin-top: 4px; }
