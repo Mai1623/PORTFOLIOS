@@ -23,7 +23,6 @@ public class Rectangulo {
     int base;
     int altura;
     
-    // Metodos
 
     // Calcula el area
     public double calcularArea() {
@@ -44,8 +43,8 @@ public class Rectangulo {
     public void mostrarInformacion() {
         System.out.println("Base: " + base);
         System.out.println("Altura: " + altura);
-        System.out.println("Área: " + calcularArea());
-        System.out.println("Perímetro: " + calcularPerimetro());
+        System.out.println("area: " + calcularArea());
+        System.out.println("Perimetro: " + calcularPerimetro());
         System.out.println("¿Es un cuadrado?: " + esCuadrado());
     }
 }

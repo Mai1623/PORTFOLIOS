@@ -1,62 +1,40 @@
-/*
-Validador de usuarios de una plataforma
-Nivel intermedio-avanzado
-Enunciado
-Una plataforma web necesita validar los datos de registro de sus usuarios. Vamos a crear un programa que compruebe si un nombre de usuario y una contraseña cumplen una serie de requisitos.
-Requisitos del nombre de usuario
-El nombre de usuario:
-    Debe tener entre 5 y 12 caracteres.
-    Solo puede contener letras, números y guion bajo (_).
-    Debe comenzar por una letra.
-Ejemplos:
-Usuario         Resultado
-fran_25         Válido
-alumno2026      Válido
-2alumno         No válido
-fran@25         No válido
-abc             No válido
+import java.util.Scanner;
+import java.util.regex.Pattern;
 
-Requisitos de la contraseña
-La contraseña:
-    Debe tener al menos 8 caracteres.
-    Debe contener al menos una letra mayúscula.
-    Debe contener al menos una letra minúscula.
-    Debe contener al menos un número.
-    Debe contener al menos un carácter especial de entre !, @, #, $ o %.
-   
-Ejemplos:
-Contraseña          Resultado
-JavaDAW25!          Válida
-programacion1A#     Válida
-java12345           No válida
-JAVADAW25!          No válida
-JavaDAW!            No válida
-JavaDAW25           No válida
-
-Apartados
-    Solicitar el nombre de usuario.
-    Comprobar si cumple todos los requisitos.
-    Solicitar una contraseña.
-    Comprobar si cumple todos los requisitos.
-    Mostrar por separado qué validaciones ha superado y cuáles no.
-    Indicar si el registro puede completarse.
-Pistas para resolverlo
-Para el usuario:
-    ^[a-zA-Z][a-zA-Z0-9_]{4,11}$
-Para la contraseña, se pueden utilizar varias comprobaciones independientes con matches():
-Requisito                               Patrón
-Al menos 8 caracteres                   .{8,}
-Contiene mayúscula                      .*[A-Z].*
-Contiene minúscula                      .*[a-z].*
-Contiene un número                      .*\\d.*
-Contiene carácter especial permitido    .*[!@#$%].*
-
-*/
-
-/**
- *
- * @author Maitane Navarro
- */
+/** Valida usuario y contraseña e informa del resultado de cada regla. */
 public class Ejercicio38 {
-    
+    private static final Pattern USUARIO = Pattern.compile("^[a-zA-Z][a-zA-Z0-9_]{4,11}$");
+    private static final Pattern LONGITUD = Pattern.compile(".{8,}");
+    private static final Pattern MAYUSCULA = Pattern.compile(".*[A-Z].*");
+    private static final Pattern MINUSCULA = Pattern.compile(".*[a-z].*");
+    private static final Pattern NUMERO = Pattern.compile(".*[0-9].*");
+    private static final Pattern ESPECIAL = Pattern.compile(".*[!@#$%].*");
+
+    static boolean cumple(Pattern patron, String texto) {
+        return patron.matcher(texto).matches();
+    }
+
+    public static void main(String[] args) {
+        try (Scanner teclado = new Scanner(System.in)) {
+            System.out.print("Nombre de usuario: ");
+            String usuario = teclado.nextLine();
+            System.out.print("Contraseña: ");
+            String clave = teclado.nextLine();
+
+            boolean usuarioValido = cumple(USUARIO, usuario);
+            boolean longitud = cumple(LONGITUD, clave);
+            boolean mayuscula = cumple(MAYUSCULA, clave);
+            boolean minuscula = cumple(MINUSCULA, clave);
+            boolean numero = cumple(NUMERO, clave);
+            boolean especial = cumple(ESPECIAL, clave);
+
+            System.out.println("Usuario válido: " + usuarioValido);
+            System.out.println("Mínimo 8 caracteres: " + longitud);
+            System.out.println("Incluye mayúscula: " + mayuscula);
+            System.out.println("Incluye minúscula: " + minuscula);
+            System.out.println("Incluye número: " + numero);
+            System.out.println("Incluye símbolo ! @ # $ %: " + especial);
+            System.out.println("Registro " + (usuarioValido && longitud && mayuscula && minuscula && numero && especial ? "válido" : "no válido"));
+        }
+    }
 }

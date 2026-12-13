@@ -7,6 +7,6 @@
  *
  * @author Maitane Navarro
  */
-class Posicion {
+class posicion {
     
 }
