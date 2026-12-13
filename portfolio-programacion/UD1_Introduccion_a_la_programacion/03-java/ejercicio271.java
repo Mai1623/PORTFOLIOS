@@ -38,7 +38,12 @@ public class Ejercicio271 {
         int edadCliente = teclado.nextInt();
         
         //Calculamos precio
-        double precio = edadCliente <= 12 ? 5.0 : 8.0;
+        if (edadCliente < 0) {
+            System.out.println("La edad no puede ser negativa.");
+            teclado.close();
+            return;
+        }
+        double precio = edadCliente < 12 ? 5.0 : (edadCliente < 65 ? 8.0 : 6.0);
 
         // Mostramos los datos del cliente
         System.out.println("Cliente: " + nombreCliente);

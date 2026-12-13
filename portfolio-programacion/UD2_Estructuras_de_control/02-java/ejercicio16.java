@@ -48,7 +48,7 @@ public class Ejercicio16 {
 
             // Comprueba si ha elegido la opción 3
             } else if (opcion == 3) { 
-                System.out.println("Gracias por usar el cajero. ¡Aguuuur!");
+                System.out.println("Gracias por usar el cajero. ¡Adiós!");
             
             // Cerrar el bucle y terminar bucle
                 break;
@@ -59,6 +59,7 @@ public class Ejercicio16 {
 
             }
         }
+        teclado.close();
     }
 
 }

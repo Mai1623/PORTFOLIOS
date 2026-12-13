@@ -1,42 +1,44 @@
-/*
-El Guardián del Sistema:
-Pide un PIN de acceso e indica con if/else si es correcto o incorrecto.
-Usa un bucle while para dar al usuario un máximo de 3 oportunidades.
-Añade un menú a tu elección con switch cuando acierte.
-
-siguiente dia sin el break y con el do-while
- */
-
-/**
- *
-  Maitane
- */
-
-
 import java.util.Scanner;
 
+/** Controla el acceso con PIN, limita los intentos y muestra un menú. */
 public class Ejercicio19BREAK {
     public static void main(String[] args) {
-        Scanner teclado = new Scanner(System.in);
-        // PIN correcto
         final int pinCorrecto = 2580;
-        // Iniciamos en 0
-        int contador = 0;
-        
-        while (contador <= 3 || pinCorrecto != 2580)
-        {
-            System.out.println("Introduce el PIN: ");
-            int numero = teclado.nextInt();
-            
-            if (numero == pinCorrecto){
-                System.out.println("El PIN es correcto: ");
-                System.out.println("Has necesitado " + contador + " intentos.");
-                break;
-            }else {
-                System.out.println("Has introducido el PIN erroneamene ");
-                        }
-            contador++;
-            }
-        }
-    }
+        int intentos = 0;
+        boolean accesoConcedido = false;
+        Scanner teclado = new Scanner(System.in);
 
+        while (intentos < 3) {
+            System.out.print("Introduce el PIN: ");
+            int pin = teclado.nextInt();
+            intentos++;
+
+            if (pin == pinCorrecto) {
+                accesoConcedido = true;
+                System.out.println("PIN correcto. Acceso concedido.");
+                break;
+            }
+            System.out.println("PIN incorrecto. Te quedan " + (3 - intentos) + " intentos.");
+        }
+
+        if (accesoConcedido) {
+            System.out.println("1. Ver perfil");
+            System.out.println("2. Cerrar sesión");
+            System.out.print("Elige una opción: ");
+            int opcion = teclado.nextInt();
+            switch (opcion) {
+                case 1:
+                    System.out.println("Mostrando perfil.");
+                    break;
+                case 2:
+                    System.out.println("Sesión cerrada.");
+                    break;
+                default:
+                    System.out.println("Opción no válida.");
+            }
+        } else {
+            System.out.println("Acceso bloqueado.");
+        }
+        teclado.close();
+    }
+}
